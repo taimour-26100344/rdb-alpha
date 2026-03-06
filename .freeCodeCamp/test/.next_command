@@ -45,3 +45,4 @@ psql --username=freecodecamp -database=univer
 psql --username=freecodecamp --database=univer
 psql --username=freecodecamp --dbname==univer
 psql --username=freecodecamp --dbname=universe
+pg_dump -cC --inserts -U freecodecamp universe > universe.sql

@@ -271,6 +271,16 @@ ALTER TABLE ONLY public.star ALTER COLUMN star_id SET DEFAULT nextval('public.st
 -- Data for Name: asteroid; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
+INSERT INTO public.asteroid VALUES (1, 'Ceres', 939, false);
+INSERT INTO public.asteroid VALUES (2, 'Vesta', 525, false);
+INSERT INTO public.asteroid VALUES (3, 'Pallas', 512, false);
+INSERT INTO public.asteroid VALUES (4, 'Hygiea', 434, false);
+INSERT INTO public.asteroid VALUES (5, 'Eros', 17, true);
+INSERT INTO public.asteroid VALUES (6, 'Bennu', 1, true);
+INSERT INTO public.asteroid VALUES (7, 'Ryugu', 1, true);
+INSERT INTO public.asteroid VALUES (8, 'Itokawa', 0, false);
+INSERT INTO public.asteroid VALUES (9, 'Apophis', 0, true);
+INSERT INTO public.asteroid VALUES (10, 'Didymos', 1, false);
 
 
 --
@@ -345,7 +355,7 @@ INSERT INTO public.star VALUES (6, 'Proxima Centauri', 1, true, 4500, NULL);
 -- Name: asteroid_asteroid_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.asteroid_asteroid_id_seq', 1, false);
+SELECT pg_catalog.setval('public.asteroid_asteroid_id_seq', 10, true);
 
 
 --
